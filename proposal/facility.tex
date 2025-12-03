@@ -1,0 +1,123 @@
+\documentclass[11pt]{article}
+%\usepackage[utf8]{inputenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage[margin=1.0in]{geometry}
+
+\usepackage{setspace}
+\usepackage{wrapfig}
+
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{mathptmx}
+\usepackage{bm}
+\usepackage{amsmath}
+\def\vec#1{{\bm #1}}
+\def\tnull{{\text{null}}}
+\def\vec#1{{\bm #1}}
+\def\diag{\text{diag}}
+\def\mat#1{\mathbf{#1}}
+\def\Xmat{{\bm X}}
+\def\Exp{{\mathbb E}}
+\def\Var{\text{Var}}
+\def\ErdosRenyi{{Erd\H{o}s-R\'{e}nyi}\xspace}
+\def\given{\mid}
+\DeclareUnicodeCharacter{0301}{*************************************}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}%
+
+\usepackage[explicit]{titlesec}
+\usepackage{draftfigure}
+\setlength{\parskip}{3.4pt}%
+\setlength{\parindent}{0pt}%
+\usepackage{titling}
+\usepackage{xspace}
+\usepackage{enumitem}% http://ctan.org/pkg/enumitem
+%\usepackage[colorinlistoftodos,prependcaption,textsize=tiny]{todonotes}
+
+% Figure packages
+\usepackage{wrapfig}
+\usepackage[font=small,labelfont=bf]{caption}
+
+\setlist[itemize]{noitemsep, topsep=0pt}
+
+% Citations
+\usepackage[
+    backend=biber,
+    sortcites=true,
+    style=nature,
+    maxbibnames=99,
+    %sorting=ynt
+]{biblatex}
+
+% Ignore irrelevant biblatex fields
+\AtEveryBibitem{%
+ \clearfield{url}%
+ \clearfield{urlyear}%
+ \clearfield{langid}%
+ \clearfield{month}%
+ \clearfield{day}%
+ \clearfield{issn}%
+ \clearfield{isbn}%
+ \clearfield{doi}%%
+ \clearfield{pagetotal}%%
+ \clearfield{ISSN}%%
+ \clearfield{tex.ids}%%
+ \clearfield{note}%%
+ \clearfield{eprinttype}%
+ \clearfield{eprint}
+ \clearlist{language}%
+ \clearfield{language}%
+ \clearlist{editor}%
+ \clearfield{editor}%
+}
+
+\addbibresource{../reference.bib}
+
+\titlespacing\section{0pt}{1pt}{-1pt}
+\titlespacing\subsection{0pt}{-1pt}{-3pt}
+\titlespacing\subsubsection{0pt}{-1pt}{-3pt}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{15}\bfseries}
+  {\thesection.}
+  {1em}
+  {#1}
+
+\renewcommand{\thesection}{\Alph{section}}
+
+\usepackage{xcolor}
+\def\sk#1{{\color{blue}\textbf{SK: #1}}}
+\def\dm#1{{\color{orange}\textbf{DM: #1}}}
+\def\proposed{eMAP\xspace}
+
+\title{<title>}
+\author{<name>}
+\date{}
+
+\begin{document}
+
+\begin{center}
+  \textbf{FACILITIES, EQUIPMENT, AND OTHER RESOURCES}
+\end{center}
+\vspace{0em}
+
+\textbf{Computational Infrastructure at Binghamton University}: As the leading institution in the SUNY system, Binghamton University provides SUNY researchers with access to a high-performance computing cluster, AiMOS. With a capacity of 8 peta-flops, AiMOS is the most potent supercomputer in New York State and ranks 91st globally in TOP500. It is specifically designed to facilitate the exploration of new AI applications that require extensive GPU usage. AiMOS provides powerful computational resources to support this project. Besides AiMOS, PI Kojaku will utilize his high-performance workstation, equipped with 4 NVIDIA RTXA6000 GPUs, 1T RAM, and 3.84TB SSD, and 3.84TB HDD, to support this project.
+Technical support for the maintenance of the high-performance workstation is provided by the Information Technology Services (ITS) at Thomas J. Watson College of Engineering and Applied Science at Binghamton University.
+Additionally, the ITS offers a Virtual Machine (VM) service, which allows users to create and manage their VMs. The VMs are hosted on a high-performance server with 16GB RAM and 4 CPUs, with the option to scale up the resources as needed. The servers are backed up daily and maintained by the University's technical staff, ensuring the security and reliability of the database. We will register a domain name for the database for eight years, ensuring the long-term accessibility of the database.
+
+\textbf{Interdisciplinary Collaboration and Education}:
+Binghamton University fosters interdisciplinary research, blending social sciences, humanities, and STEM fields. A concrete example of this is the collaborative research conducted between the School of Management and the Engineering Department, which has delved into open collaborative problem-solving using the embedding approach. Such interdisciplinary research is highly encouraged and strongly supported by the university through various programs such as the Transdisciplinary Areas of Excellence (TAEs) and seed grant programs.
+The Data-Intensive Discovery and Analysis (DiDa) offered by the Harpur College of Arts and Sciences is another example of the university's commitment to interdisciplinary research and education. This program offers a minor in data science to students from all disciplines, including humanities and social sciences. This program is an ideal pool of talented interdicisplinary students to assist with our project.
+Additionally, Binghamton and especially CoCo collaborate in various ways with major centers of network science research in the northeastern United States (e.g., CSS US Northeast Chapter and NERCCS), making it a geographic and social hub for the region. This is very useful for recruiting research collaborators and users.
+These interdisciplinary collaborations and education programs will make Binghamton University an ideal environment for this project.
+
+PI Kojaku is a member of CoCo, a research center at Binghamton University dedicated to complex systems research. CoCo provides resources and administrative support to its researchers. It also fosters partnerships with industry, government, and other academic institutions. CoCo will help disseminate our data infrastructure through its network. This includes presentations at CoCo events and featuring the data infrastructure on CoCo's website. This will ensure our research reaches a broader audience.
+CoCo also has a student group, CoCo CRISPIE, which ca n provide a pool of talented students to assist with our project. Their involvement will foster a learning environment and promote the development of future researchers in the STEM field.
+Finally, together with CoCo, we will pursue additional funding opportunities, both internal and external, to support the further development and maintenance of our data infrastructure.
+
+\textbf{Lab Space at Binghamton University}: The PI's department has a dedicated laboratory area for faculties and graduate students. This space is equipped with typical office amenities such as desks, chairs, and whiteboards. Additionally, the lab is equipped with a high-speed internet connection, facilitating efficient communication and collaboration among the Principal Investigators and their research teams.
+
+
+
+\end{document}
+

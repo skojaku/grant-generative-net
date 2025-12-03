@@ -1,0 +1,132 @@
+\documentclass[11pt]{article}
+%\usepackage[utf8]{inputenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage[margin=1.0in]{geometry}
+
+\usepackage{setspace}
+\usepackage{wrapfig}
+
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{mathptmx}
+\usepackage{bm}
+\usepackage{amsmath}
+\def\vec#1{{\bm #1}}
+\def\tnull{{\text{null}}}
+\def\vec#1{{\bm #1}}
+\def\diag{\text{diag}}
+\def\mat#1{\mathbf{#1}}
+\def\Xmat{{\bm X}}
+\def\Exp{{\mathbb E}}
+\def\Var{\text{Var}}
+\def\ErdosRenyi{{Erd\H{o}s-R\'{e}nyi}\xspace}
+\def\given{\mid}
+\DeclareUnicodeCharacter{0301}{*************************************}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}%
+\usepackage[normalem]{ulem}
+
+
+\usepackage[explicit]{titlesec}
+\usepackage{draftfigure}
+\setlength{\parskip}{3.4pt}%
+\setlength{\parindent}{0pt}%
+\usepackage{titling}
+\usepackage{xspace}
+\usepackage{enumitem}% http://ctan.org/pkg/enumitem
+%\usepackage[colorinlistoftodos,prependcaption,textsize=tiny]{todonotes}
+
+% Figure packages
+\usepackage{wrapfig}
+\usepackage[font=small,labelfont=bf]{caption}
+
+\setlist[itemize]{noitemsep, topsep=0pt}
+
+% Citations
+\usepackage[
+    backend=biber,
+    sortcites=true,
+    style=nature,
+    maxbibnames=99,
+    %sorting=ynt
+]{biblatex}
+
+% Ignore irrelevant biblatex fields
+\AtEveryBibitem{%
+ \clearfield{url}%
+ \clearfield{urlyear}%
+ \clearfield{langid}%
+ \clearfield{month}%
+ \clearfield{day}%
+ \clearfield{issn}%
+ \clearfield{isbn}%
+ \clearfield{doi}%%
+ \clearfield{pagetotal}%%
+ \clearfield{ISSN}%%
+ \clearfield{tex.ids}%%
+ \clearfield{note}%%
+ \clearfield{eprinttype}%
+ \clearfield{eprint}
+ \clearlist{language}%
+ \clearfield{language}%
+ \clearlist{editor}%
+ \clearfield{editor}%
+}
+
+\addbibresource{../reference.bib}
+
+\titlespacing\section{0pt}{1pt}{-1pt}
+\titlespacing\subsection{0pt}{-1pt}{-3pt}
+\titlespacing\subsubsection{0pt}{-1pt}{-3pt}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{15}\bfseries}
+  {\thesection.}
+  {1em}
+  {#1}
+
+\renewcommand{\thesection}{\Alph{section}}
+
+\usepackage{xcolor}
+\def\sk#1{{\color{blue}\textbf{SK: #1}}}
+\def\dm#1{{\color{orange}\textbf{DM: #1}}}
+\def\proposed{eMAP\xspace}
+
+\title{Streamlining interdisciplinary research through unified mobility data representation}
+\author{Sadamori Kojaku, Dakota Murray}
+\date{}
+
+\begin{document}
+
+\begin{center}
+  \textbf{PLAN FOR DATA MANAGEMENT AND SHARING OF THE PRODUCT OF RESEARCH}
+\end{center}
+\vspace{0em}
+
+\textit{\uline{Data Collection and Documentation}}:
+Following the National Science Foundation (NSF) guidelines for research dissemination and sharing, our project will collect diverse data types, including scientific publications, online reviews, forums, and other digital content relevant to our research. We will source this data from publicly accessible repositories to ensure we use the most comprehensive and current information.
+Recognizing the importance of data provenance, transparency, and reproducibility, we will document all data, including its source, characteristics, and collection methods, together with the software tools used for data processing and analysis. This will ensure that all data produced in the project is traceable and replicable, ensuring the integrity and reliability of our research findings.
+
+\textit{\uline{Data Security}}:
+To guarantee the security and integrity of our data, it will be stored on Binghamton University's Information Technology Services (ITS) managed servers. These servers have advanced security features such as robust firewalls, sophisticated intrusion detection systems for continuous monitoring, and regular security checks to fix vulnerabilities.
+We will also protect the data from loss due to system failures, natural disasters, or cyber-attacks by implementing a thorough backup strategy. This includes regular, automated backups monitored by the ITS team to ensure accuracy and consistency.
+Additionally, backups will be stored securely off-site for extra protection and to facilitate data recovery in case of a major failure at the primary storage location.
+
+\textit{\uline{Data Storage}}:
+Following the NSF's guidelines, our project will use a PostgreSQL database for its proven reliability and features to store data securely. The database will be on a high-performance workstation, overseen by the PIs at Binghamton University, and will have monthly backups to ensure data integrity and availability. The University's technical staff will manage and monitor these backups, adding an extra layer of security and ensuring the data's long-term reliability and accessibility.
+
+\textit{\uline{Data Processing and Reproducibility}}:
+Acknowledging the dynamic nature of data, we plan to implement an automated data pipeline using SnakeMake, a flexible and user-friendly workflow management system. This pipeline will facilitate the smooth integration and frequent updates of data, with every modification meticulously tracked through version control to ensure transparency and reproducibility.
+To improve our software's accessibility and usability across different computing environments, we will create a Docker image containing all necessary software components. This approach eliminates complex installation procedures across operating systems and aligns with the NSF reproducibility standards, making our software easily portable and consistent across platforms, thus simplifying its use in various research settings.
+
+\textit{\uline{Data Accessibility \& Long-term Preservation}}:
+To ensure our research is accessible, we will use both institutional and public repositories.
+Our datasets, research outputs, and supplementary materials will be stored in The Open Repository at Binghamton (The ORB) and public repositories like Zenodo and Figshare. These platforms provide persistent identifiers, making our work easily findable, citable, and creditable. This approach aims to increase the impact of our research across scientific disciplines and communities.
+
+\textit{\uline{Ethical Considerations}}:
+We are committed to ethical data management by strictly adhering to privacy, intellectual property rights, and legal requirements. Our processes for handling, storing, and sharing data will be transparent, secure, and fully compliant with NSF policies. We prioritize data integrity and confidentiality to maintain the trust of our research participants and the academic community. Our goal is to conduct research responsibly, fostering trust and accountability while meeting the highest ethical and legal standards.
+
+\textit{\uline{Review and Update of Data Management Plan}}:
+Our data management plan will be reviewed annually to stay relevant and effective. This review will adjust for new data types, policy changes, or technological advances, ensuring we meet the NSF evolving data management standards. This proactive approach will improve our research data's integrity and accessibility and support best practices in data stewardship within the scientific community.
+
+\end{document}

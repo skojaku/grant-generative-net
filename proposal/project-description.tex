@@ -1,0 +1,213 @@
+% !TeX TXS-program:bibliography = txs:///biber
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.0in]{geometry}
+\usepackage[english]{babel}
+\usepackage{setspace}
+\usepackage[normalem]{ulem}
+\usepackage{wrapfig}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{mathptmx}
+\usepackage{bm}
+\usepackage{amsmath}
+\def\vec#1{{\bm #1}}
+\def\tnull{{\text{null}}}
+\def\vec#1{{\bm #1}}
+\def\diag{\text{diag}}
+\def\mat#1{\mathbf{#1}}
+\def\Xmat{{\bm X}}
+\def\Exp{{\mathbb E}}
+\def\Var{\text{Var}}
+\def\ErdosRenyi{{Erd\H{o}s-R\'{e}nyi}\xspace}
+\def\given{\mid}
+%\DeclareUnicodeCharacter{0301}{*************************************}
+
+\pagestyle{empty}
+\usepackage[explicit]{titlesec}
+\usepackage{draftfigure}
+\setlength{\parskip}{3.4pt}%
+\setlength{\parindent}{0pt}%
+\usepackage{titling}
+\usepackage{xspace}
+\usepackage{enumitem}% http://ctan.org/pkg/enumitem
+%\usepackage[colorinlistoftodos,prependcaption,textsize=tiny]{todonotes}
+
+
+\hyphenation{stan-dard-ized}
+
+
+
+% Figure packages
+\usepackage{wrapfig}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{xcolor}
+\definecolor{babyblue}{rgb}{0.54, 0.81, 0.94}
+\definecolor{salmon}{rgb}{1.0, 0.55, 0.41}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=salmon]{hyperref}%
+\usepackage{nohyperref}
+
+\setlist[itemize]{noitemsep, topsep=0pt}
+% Citations
+\usepackage[
+    backend=biber,
+    sortcites=true,
+    style=nature,
+    maxbibnames=99,
+    %sorting=ynt
+]{biblatex}
+\usepackage{babel}
+\addbibresource{../reference.bib}
+
+% Ignore irrelevant biblatex fields
+\AtEveryBibitem{%
+ \clearfield{url}%
+ \clearfield{urlyear}%
+ \clearfield{langid}%
+ \clearfield{month}%
+ \clearfield{day}%
+ \clearfield{issn}%
+ \clearfield{isbn}%
+ \clearfield{doi}%%
+ \clearfield{pagetotal}%%
+ \clearfield{ISSN}%%
+ \clearfield{tex.ids}%%
+ \clearfield{note}%%
+ \clearfield{eprinttype}%
+ \clearfield{eprint}
+ \clearlist{language}%
+ \clearfield{language}%
+ \clearlist{editor}%
+ \clearfield{editor}%
+ \clearlist{version}%
+ \clearfield{version}%
+}
+
+%\addbibresource{../reference.bib}
+
+\titlespacing\section{0pt}{1pt}{-1pt}
+\titlespacing\subsection{0pt}{-1pt}{-3pt}
+\titlespacing\subsubsection{0pt}{-1pt}{-3pt}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{15}\bfseries}
+  {\thesection.}
+  {1em}
+  {#1}
+
+\renewcommand{\thesection}{\Alph{section}}
+
+\usepackage{xcolor}
+\def\sk#1{{\color{blue}\textbf{SK: #1}}}
+\def\dm#1{{\color{orange}\textbf{DM: #1}}}
+\def\proposed{Atlas*\xspace}
+
+\renewcommand\figurename{Fig.}
+
+\title{<Title>}
+\author{Sadamori Kojaku, ...}
+\date{}
+
+\begin{document}
+
+\pagenumbering{arabic}
+
+
+%   \textbf{PROJECT DESCRIPTION - Charting intellectual space: an infrastructure for a unified, interpretable, cross-domain embedding of intellectual mobility} \\
+%   % \vspace{1em} PROJECT DESCRIPTION
+% \vspace{0em}
+
+% ======================================================================
+% PROJECT DESCRIPTION
+% ======================================================================
+\section{Motivation \& overview}
+%\label{sec:project-description}
+
+\lipsum[1-2]
+
+
+% WHY NOW
+{\bf Why now?}
+\lipsum[1-2]
+
+% WHY US
+{\bf Why us?}
+\lipsum[1-2]
+
+
+% Write from here
+% WHY HNDS-I
+\textbf{Why <program name>}
+\lipsum[1-2]
+
+%
+% SECTION: BACKGROUND
+%
+\section{Background}
+\lipsum[1-2]
+
+
+\subsection{Addressing open challenges}
+\label{sec:open-challenges}
+
+
+\section{Detailed research plan}
+\label{sec:detailed-research-plan}
+
+\subsection{Potential Risks and Mitigation Strategies}
+\label{sec:risks}
+
+
+\section{Project timeline}
+\label{sec:timeline}
+
+
+\section{Evaluating success}
+\label{sec:evaluating}
+
+
+\section{Collaborations}
+\label{sec:advisory-board}
+
+This project will benefit from the expertise of a group of collaborators who bring unique insights to enrich the project's interdisciplinary scope.
+\textbf{Dr. A...} \lipsum[1]
+\textbf{Dr. B...} \lipsum[1]
+\textbf{Dr. C...} \lipsum[1]
+These collaborators ensure that the project's infrastructure serves a broad research community, integrating diverse perspectives and expertise.
+
+
+\section*{Intellectual Merit}
+\label{sec:intel-merit}
+
+%
+\textbf{merit 1}: \lipsum[1]
+\textbf{merit 2}: \lipsum[1]
+\textbf{merit 3}: \lipsum[1]
+
+%
+%
+% BROADER IMPACTS
+%
+%
+\section*{Broader Impacts}
+
+\textbf{impact 1}: \lipsum[1]
+\textbf{impact 2}: \lipsum[1]
+\textbf{impact 3}: \lipsum[1]
+
+%
+%
+%
+\section*{Results of Prior NSF support}
+\lipsum[1]
+
+\clearpage
+\begin{center}
+  \textbf{REFERENCES CITED}
+\end{center}
+
+%\nocite{*}
+\printbibliography
+
+\end{document}

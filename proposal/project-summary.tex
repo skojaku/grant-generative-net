@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+%\usepackage[utf8]{inputenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage[margin=1in]{geometry}
+
+\usepackage{setspace}
+\usepackage{wrapfig}
+
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{mathptmx}
+\usepackage{bm}
+\usepackage{amsmath}
+\usepackage{ulem}
+\def\vec#1{{\bm #1}}
+\def\tnull{{\text{null}}}
+\def\vec#1{{\bm #1}}
+\def\diag{\text{diag}}
+\def\mat#1{\mathbf{#1}}
+\def\Xmat{{\bm X}}
+\def\Exp{{\mathbb E}}
+\def\Var{\text{Var}}
+\def\ErdosRenyi{{Erd\H{o}s-R\'{e}nyi}\xspace}
+\def\given{\mid}
+\DeclareUnicodeCharacter{0301}{*************************************}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}%
+\pagestyle{empty}
+\usepackage[explicit]{titlesec}
+\usepackage{draftfigure}
+\setlength{\parskip}{3.4pt}%
+\setlength{\parindent}{0pt}%
+\usepackage{titling}
+\usepackage{xspace}
+\usepackage{enumitem}% http://ctan.org/pkg/enumitem
+%\usepackage[colorinlistoftodos,prependcaption,textsize=tiny]{todonotes}
+
+% Figure packages
+\usepackage{wrapfig}
+\usepackage[font=small,labelfont=bf]{caption}
+
+\setlist[itemize]{noitemsep, topsep=0pt}
+
+% Citations
+%\usepackage[
+%    backend=biber,
+%    sortcites=true,
+%    style=nature,
+%    maxbibnames=99,
+%    %sorting=ynt
+%]{biblatex}
+
+\titlespacing\section{0pt}{1pt}{-1pt}
+\titlespacing\subsection{0pt}{-1pt}{-3pt}
+\titlespacing\subsubsection{0pt}{-1pt}{-3pt}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{15}\bfseries}
+  {\thesection.}
+  {1em}
+  {#1}
+
+\renewcommand{\thesection}{\Alph{section}}
+
+\usepackage{xcolor}
+\def\sk#1{{\color{blue}\textbf{SK: #1}}}
+\def\dm#1{{\color{orange}\textbf{DM: #1}}}
+\def\proposed{eMAP\xspace}
+
+\title{<title >}
+\author{Sadamori Kojaku, ...}
+\date{}
+
+\begin{document}
+
+%\textbf{Project Summary: Charting intellectual space: an infrastructure for a unified, interpretable, cross-domain embedding of intellectual mobility}
+\textbf{Overview}\\
+\lipsum[1]
+
+%
+%
+\textbf{Intellectual Merit}\\
+\textbf{First},
+\lipsum[1]
+\textbf{Second},
+\lipsum[1]
+\textbf{Third},
+\lipsum[1]
+
+%
+\textbf{Broader Impacts}\\
+\lipsum[1]
+
+\end{document}
+
